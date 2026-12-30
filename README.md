@@ -89,9 +89,9 @@ Measured total inventory weight per product category
 🛠️ How to Use This Project
 Clone the repository
 
-git clone https://github.com/amlanmohanty/zepto-SQL-data-analysis-project.git
-cd zepto-SQL-data-analysis-project
-Open zepto_SQL_data_analysis.sql
+git clone https://github.com/chaitanywadkar-cmd/zepto_SQL_data_analysis.git
+cd zepto_SQL_data_analysis.git
+Open zepto_SQL_data_analysis.git
 
 This file contains:
 
